@@ -1,4 +1,4 @@
-# Robot Nadia
+# Robot Nadia - Praktikum Version Control & CI/CD
 
 ## Description
 This repository contains a robot control project
@@ -16,4 +16,9 @@ using PID (Proportional Integral Derivative).
 Python
 
 ## Version Control
-Git and GitHub# Robot Nadia - Praktikum Version Control & CI/CD
+Git and GitHub
+
+## Features
+- PID Controller
+- Anti-Windup Protection
+- Automated Unit Testing
