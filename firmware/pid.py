@@ -1,5 +1,5 @@
 class PIDController:
-    def __init__(self, Kp=1.0, Ki=0.0, Kd=0.0, output_limits=(-100, 100)):
+    def __init__(self, Kp=1.2, Ki=0.4, Kd=0.0, output_limits=(-100, 100)):
         self.Kp = Kp
         self.Ki = Ki
         self.Kd = Kd
