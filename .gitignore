@@ -1,0 +1,12 @@
+build/
+install/
+log/
+*.bag
+*.db3
+.env
+.vscode/
+__pycache__/
+*.pyc
+*.o
+*.hex
+*.bin
