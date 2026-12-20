@@ -12,6 +12,11 @@ class PIDController:
         self.integral += error * dt
         derivative = (error - self.prev_error) / dt
         output = self.Kp * error + self.Ki * self.integral + self.Kd * derivative
+        
+        # Anti-windup
+        if abs(output) >= self.output_limits[1]:
+            self.integral -= error * dt
+            
         output = max(self.output_limits[0], min(self.output_limits[1], output))
         self.prev_error = error
         return output
